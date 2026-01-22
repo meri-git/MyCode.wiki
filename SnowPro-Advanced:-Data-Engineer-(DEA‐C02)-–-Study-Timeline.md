@@ -18,6 +18,8 @@
 * Refresh SnowPro Core concepts at an advanced depth
 * Identify early knowledge gaps
 
+[Exam Details](https://learn.snowflake.com/en/certifications/snowpro-advanced-dataengineer-C02/?pdf_name=SnowProDataEngineerStudyGuide)
+
 === Activities ===
 
 * Read DEA-C02 Exam Guide end-to-end
