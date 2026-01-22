@@ -1,5 +1,3 @@
-# SnowPro Advanced: Data Engineer (DEA-C02) – Study Timeline
-
 ## Overview
 
 * **Target Audience:** Experienced Snowflake Data Engineer
