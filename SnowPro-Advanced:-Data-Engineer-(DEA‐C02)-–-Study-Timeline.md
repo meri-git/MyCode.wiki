@@ -1,7 +1,7 @@
 ## Overview
 
 * **Target Audience:** Experienced Snowflake Data Engineer
-* **Experience Level:** Snowflake hands-on since 2021
+* **Experience Level:** Snowflake hands-on
 * **Estimated Duration:** 4–5 weeks
 * **Time Commitment:** 6–8 hours per week
 * **Exam Focus:** Architecture decisions, trade-offs, performance, security
