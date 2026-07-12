@@ -14,7 +14,7 @@ Domains & weightings per the GES-C02 study guide (last updated Apr 30, 2026):
 ## Week 1 · Jul 10–15 — Domain 1.0: Overview (Days 1–6 of 6)
 `0/6`
 
-- [ ] **Day 1 (redo):** Cortex ecosystem map refresh — Cortex Models & Functions, Cortex Fine-tuning, Cortex Search, Cortex Analyst, Cortex Agents (note the renamed function family, `AI_COMPLETE` etc.)
+- [x] **Day 1 - 7/11/26: (redo):** Cortex ecosystem map refresh — Cortex Models & Functions, Cortex Fine-tuning, Cortex Search, Cortex Analyst, Cortex Agents (note the renamed function family, `AI_COMPLETE` etc.)
 - [ ] **Day 2:** New Domain 1 additions — Snowflake Cortex Code (Snowsight UI + CLI), Snowflake Copilot Inline, Snowflake Intelligence
 - [ ] **Day 3:** Interfaces — AI Studio, SQL, REST API; bringing your own models — Snowflake Model Registry, Snowpark Container Services
 - [ ] **Day 4:** Gen AI capabilities — Prompting, Cortex AI functions (vector-embedding, context windows), Cortex Search (multi-index queries, access control requirements, different ways to use Cortex Search)
