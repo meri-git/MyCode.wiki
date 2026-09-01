@@ -20,7 +20,7 @@ Domains & weightings per the GES-C02 study guide:
 - [x] **Tue Aug 25 — Day 3:** Interfaces — AI Studio, SQL, REST API; bringing your own models — Snowflake Model Registry, Snowpark Container Services
 - [x] **Wed Aug 26 — Day 4:** Gen AI capabilities — prompting, Cortex AI functions (vector-embedding, context windows), Cortex Search deep-dive (multi-index queries, access control, use cases)
 - [x] **Thu Aug 27 — Day 5:** Cortex Analyst deep-dive — Semantic Views, Semantic Views Autopilot, YAML spec, Verified Query, Custom Instructions; Cortex Agents; Snowflake Intelligence
-- [ ] **Fri Aug 28 — Day 6 (Checkpoint):** Cross-region inference, REST APIs, Model Context Protocol (MCP), Cortex Code CLI commands, Cortex Knowledge Extensions (CKE); **Domain 1.0 mixed review quiz**
+- [x] **Fri Aug 28 — Day 6 (Checkpoint):** Cross-region inference, REST APIs, Model Context Protocol (MCP), Cortex Code CLI commands, Cortex Knowledge Extensions (CKE); **Domain 1.0 mixed review quiz**
 ## Domain 2.0: Gen AI Functions
 `0/8`
  
