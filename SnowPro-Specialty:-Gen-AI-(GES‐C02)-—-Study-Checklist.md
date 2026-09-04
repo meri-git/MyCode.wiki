@@ -13,7 +13,7 @@ Domains & weightings per the GES-C02 study guide:
 ---
  
 ## Domain 1.0: Overview
-`2/6`
+`6/6`
  
 - [x] **Day 1 (redo):** Cortex ecosystem map refresh — Cortex Models & Functions, Cortex Fine-tuning, Cortex Search, Cortex Analyst, Cortex Agents (`AI_*` renaming)
 - [x] **Day 2:** New Domain 1 additions — Cortex Code (Snowsight UI + CLI), Snowflake Copilot Inline, Snowflake Intelligence
