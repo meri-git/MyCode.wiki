@@ -1,4 +1,3 @@
-# SnowPro Specialty: Gen AI (GES-C02) — Study Checklist (v4)
 **Exam date: Friday, September 18** *(confirmed reschedule from Aug 27)*
  
 Domains & weightings per the GES-C02 study guide:
@@ -28,7 +27,7 @@ Domains & weightings per the GES-C02 study guide:
 - [x] **Sat Aug 29 (3h):** Helper functions (`AI_COUNT_TOKENS`, `TRY_COMPLETE`, `SPLIT_TEXT_RECURSIVE_CHARACTER`, `SPLIT_TEXT_MARKDOWN_HEADER`, `TO_FILE`, `PROMPT`); choosing a model (capability/latency/cost/accuracy/Provisioned Throughput) + Unstructured data analysis (`AI_PARSE_DOCUMENT`, `AI_EXTRACT`, `AI_SIMILARITY`) + Multimodal & structured data (Cortex Analyst VQR, Cortex Search integration, Suggested Questions, `CUSTOM_INSTRUCTIONS`)
 - [x] **Sun Aug 30 (3h):** Performance considerations (latency, accuracy, Provisioned Throughput) — build one full RAG pipeline end to end + Build chat interfaces (environment setup, privileges, invoking Cortex functions in Streamlit)
 - [x] **Sun Aug 30 (3h):** Chat interfaces continued — multi-turn architecture, messages array parameter, Snowflake Intelligence (hands-on chat app)
-- [ ] **Mon Aug 31:** Checkpoint — Cortex functions in data pipelines (SQL interface, extraction/enrichment/augmentation/transformation)
+- [x] **Mon Aug 31:** Checkpoint — Cortex functions in data pipelines (SQL interface, extraction/enrichment/augmentation/transformation)
 - [ ] **Tue Sep 1:** Third-party models — Snowpark Container Services (env setup, Docker images, spec files, compute pool, image repository) + Model Registry (logging + calling a model)
 - [ ] **Tue Sep 1:** **Domain 2.0 mixed review quiz**
 ## Domain 3.0: Governance
