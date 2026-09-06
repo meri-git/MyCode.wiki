@@ -5,6 +5,7 @@ Domains & weightings per the GES-C02 study guide:
 - Domain 2.0 — Snowflake Gen AI Functions: **38%**
 - Domain 3.0 — Snowflake Gen AI Governance: **29%**
 - Domain 4.0 — Snowflake Document Processing: **15%**
+
 **Pace:** ~1 hr on weekdays, ~3 hrs on each weekend day.
  
 **Note on Domain 2.0:** the `AI_*` function family (task-specific functions) is compressed into a single quiz day since this is already a strength — no need for individual deep-dive days per function.
