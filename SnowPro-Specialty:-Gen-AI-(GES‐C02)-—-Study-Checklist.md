@@ -28,8 +28,8 @@ Domains & weightings per the GES-C02 study guide:
 - [x] **Sun Aug 30 (3h):** Performance considerations (latency, accuracy, Provisioned Throughput) — build one full RAG pipeline end to end + Build chat interfaces (environment setup, privileges, invoking Cortex functions in Streamlit)
 - [x] **Sun Aug 30 (3h):** Chat interfaces continued — multi-turn architecture, messages array parameter, Snowflake Intelligence (hands-on chat app)
 - [x] **Mon Aug 31:** Checkpoint — Cortex functions in data pipelines (SQL interface, extraction/enrichment/augmentation/transformation)
-- [ ] **Tue Sep 1:** Third-party models — Snowpark Container Services (env setup, Docker images, spec files, compute pool, image repository) + Model Registry (logging + calling a model)
-- [ ] **Tue Sep 1:** **Domain 2.0 mixed review quiz**
+- [x] **Tue Sep 1:** Third-party models — Snowpark Container Services (env setup, Docker images, spec files, compute pool, image repository) + Model Registry (logging + calling a model)
+- [x] **Tue Sep 1:** **Domain 2.0 mixed review quiz**
 ## Domain 3.0: Governance
 `0/9`
  
