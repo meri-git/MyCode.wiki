@@ -37,7 +37,7 @@ Domains & weightings per the GES-C02 study guide:
 - [x] **Wed Sep 2:** Model access controls — application roles, RBAC, account-level allowlist parameter
 - [x] **Thu Sep 3:** Data safety & security — cross-region inference, guardrails, sensitive data management (`AI_REDACT`), reducing hallucinations/bias
 - [x] **Fri Sep 4:** REST API authentication methods; practice permission-trap scenario questions
-- [ ] **Sat Sep 5 (3h):** RBAC & privileges — specific requirements for Analyst/Search/Agents/Snowflake Intelligence; roles: `CORTEX_USER`, `CORTEX_ANALYST_USER`, `CORTEX_AGENT_USER`, `CORTEX_EMBED_USER`
+- [x] **Sat Sep 5 (3h):** RBAC & privileges — specific requirements for Analyst/Search/Agents/Snowflake Intelligence; roles: `CORTEX_USER`, `CORTEX_ANALYST_USER`, `CORTEX_AGENT_USER`, `CORTEX_EMBED_USER`
 - [ ] **Sat Sep 5 (3h):** Checkpoint — mixed quiz on access controls & RBAC
 - [ ] **Sat Sep 5 (3h):** Cost monitoring — Cortex Agents (token usage limits), Cortex Search cost types (warehouse, `EMBED_TEXT`, serving, indexing), Cortex Analyst
 - [ ] **Sun Sep 6 (3h):** Cortex AI function costs — minimizing tokens, token cost implications; tracking Snowpark Container Services costs (compute pools)
