@@ -41,7 +41,7 @@ Domains & weightings per the GES-C02 study guide:
 - [x] **Sat Sep 5 (3h):** Checkpoint — mixed quiz on access controls & RBAC
 - [x] **Sat Sep 5 (3h):** Cost monitoring — Cortex Agents (token usage limits), Cortex Search cost types (warehouse, `EMBED_TEXT`, serving, indexing), Cortex Analyst
 - [x] **Sun Sep 6 (3h):** Cortex AI function costs — minimizing tokens, token cost implications; tracking Snowpark Container Services costs (compute pools)
-- [ ] **Sun Sep 6 (3h):** Usage tracking views — `CORTEX_ANALYST_USAGE_HISTORY`, `CORTEX_AISQL_USAGE_HISTORY`, `CORTEX_SEARCH_DAILY_USAGE_HISTORY`, `CORTEX_REST_API_USAGE_HISTORY`, `CORTEX_PROVISIONED_THROUGHPUT_USAGE_HISTORY`, `METERING_DAILY_HISTORY`, `METERING_HISTORY`, object tagging (hands-on)
+- [x] **Sun Sep 6 (3h):** Usage tracking views — `CORTEX_ANALYST_USAGE_HISTORY`, `CORTEX_AISQL_USAGE_HISTORY`, `CORTEX_SEARCH_DAILY_USAGE_HISTORY`, `CORTEX_REST_API_USAGE_HISTORY`, `CORTEX_PROVISIONED_THROUGHPUT_USAGE_HISTORY`, `METERING_DAILY_HISTORY`, `METERING_HISTORY`, object tagging (hands-on)
 - [ ] **Sun Sep 6 (3h):** AI observability (evaluation metrics, comparisons, tracing, logging, event tables, TruLens SDK) + **Domain 3.0 mixed review quiz + permission-trap practice**
 ## Domain 4.0: Document Processing (NEW DOMAIN)
 `0/5`
