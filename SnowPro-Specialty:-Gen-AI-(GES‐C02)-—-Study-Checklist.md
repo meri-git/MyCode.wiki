@@ -22,7 +22,7 @@ Domains & weightings per the GES-C02 study guide:
 - [x] **Thu Aug 27 — Day 5:** Cortex Analyst deep-dive — Semantic Views, Semantic Views Autopilot, YAML spec, Verified Query, Custom Instructions; Cortex Agents; Snowflake Intelligence
 - [x] **Fri Aug 28 — Day 6 (Checkpoint):** Cross-region inference, REST APIs, Model Context Protocol (MCP), Cortex Code CLI commands, Cortex Knowledge Extensions (CKE); **Domain 1.0 mixed review quiz**
 ## Domain 2.0: Gen AI Functions
-`0/8`
+`8/8`
  
 - [x] **Sat Aug 29 (3h):** **`AI_*` Functions comprehensive quiz** (compressed — strength area) — covers `AI_COMPLETE`, Structured Outputs, `AI_CLASSIFY`, `AI_EXTRACT`, `AI_SENTIMENT`, `AI_SUMMARIZE_AGG`, `AI_TRANSLATE`, `AI_EMBED`, `AI_FILTER`, `AI_AGG`, `AI_SIMILARITY`, `AI_TRANSCRIBE`, `AI_REDACT`, vector functions
 - [x] **Sat Aug 29 (3h):** Helper functions (`AI_COUNT_TOKENS`, `TRY_COMPLETE`, `SPLIT_TEXT_RECURSIVE_CHARACTER`, `SPLIT_TEXT_MARKDOWN_HEADER`, `TO_FILE`, `PROMPT`); choosing a model (capability/latency/cost/accuracy/Provisioned Throughput) + Unstructured data analysis (`AI_PARSE_DOCUMENT`, `AI_EXTRACT`, `AI_SIMILARITY`) + Multimodal & structured data (Cortex Analyst VQR, Cortex Search integration, Suggested Questions, `CUSTOM_INSTRUCTIONS`)
@@ -32,7 +32,7 @@ Domains & weightings per the GES-C02 study guide:
 - [x] **Tue Sep 1:** Third-party models — Snowpark Container Services (env setup, Docker images, spec files, compute pool, image repository) + Model Registry (logging + calling a model)
 - [x] **Tue Sep 1:** **Domain 2.0 mixed review quiz**
 ## Domain 3.0: Governance
-`0/9`
+`9/9`
  
 - [x] **Wed Sep 2:** Model access controls — application roles, RBAC, account-level allowlist parameter
 - [x] **Thu Sep 3:** Data safety & security — cross-region inference, guardrails, sensitive data management (`AI_REDACT`), reducing hallucinations/bias
