@@ -54,7 +54,7 @@ Domains & weightings per the GES-C02 study guide:
 ## Cross-Domain Review, Mocks, Taper
 `0/7`
  
-- [ ] **Sat Sep 12 (3h):** Full cross-domain review — explain the full current Cortex/Gen AI product landscape from memory, including everything new since GES-C01
+- [x] **Sat Sep 12 (3h):** Full cross-domain review — explain the full current Cortex/Gen AI product landscape from memory, including everything new since GES-C01
 - [ ] **Sat Sep 12 (3h):** **Mock Exam 1** — full length
 - [ ] **Sun Sep 13 (3h):** Review every Mock 1 missed question — doc link + trap to avoid for each
 - [ ] **Sun Sep 13 (3h):** **Mock Exam 2**
