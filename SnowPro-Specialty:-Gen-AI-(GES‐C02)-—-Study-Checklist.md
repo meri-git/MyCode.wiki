@@ -44,12 +44,12 @@ Domains & weightings per the GES-C02 study guide:
 - [x] **Sun Sep 6 (3h):** Usage tracking views — `CORTEX_ANALYST_USAGE_HISTORY`, `CORTEX_AISQL_USAGE_HISTORY`, `CORTEX_SEARCH_DAILY_USAGE_HISTORY`, `CORTEX_REST_API_USAGE_HISTORY`, `CORTEX_PROVISIONED_THROUGHPUT_USAGE_HISTORY`, `METERING_DAILY_HISTORY`, `METERING_HISTORY`, object tagging (hands-on)
 - [x] **Sun Sep 6 (3h):** AI observability (evaluation metrics, comparisons, tracing, logging, event tables, TruLens SDK) + **Domain 3.0 mixed review quiz + permission-trap practice**
 ## Domain 4.0: Document Processing (NEW DOMAIN)
-`1/5`
+`4/5`
  
 - [x] **Mon Sep 7:** Document parsing functions — `AI_PARSE_DOCUMENT` (OCR mode, LAYOUT mode, `page_split`, `page_limit`)
 - [x] **Tue Sep 8:** `AI_EXTRACT` — response format, prompt engineering for extraction
 - [x] **Wed Sep 9:** Prepare & manage documents — upload requirements, formats, size limits; implementing extraction workflows
-- [ ] **Thu Sep 10:** Automated document processing pipelines — orchestration with Streams and Tasks
+- [x] **Thu Sep 10:** Automated document processing pipelines — orchestration with Streams and Tasks
 - [ ] **Fri Sep 11 (Checkpoint):** Troubleshooting/optimizing (extraction query errors, `GET_PRESIGNED_URL`, requirements & privileges, cost/best practices), fine-tuning `arctic-extract` models; **Domain 4.0 mixed review quiz**
 ## Cross-Domain Review, Mocks, Taper
 `0/7`
