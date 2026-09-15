@@ -52,13 +52,13 @@ Domains & weightings per the GES-C02 study guide:
 - [x] **Thu Sep 10:** Automated document processing pipelines — orchestration with Streams and Tasks
 - [x] **Fri Sep 11 (Checkpoint):** Troubleshooting/optimizing (extraction query errors, `GET_PRESIGNED_URL`, requirements & privileges, cost/best practices), fine-tuning `arctic-extract` models; **Domain 4.0 mixed review quiz**
 ## Cross-Domain Review, Mocks, Taper
-`0/7`
+`3/7`
  
 - [x] **Sat Sep 12 (3h):** Full cross-domain review — explain the full current Cortex/Gen AI product landscape from memory, including everything new since GES-C01
-- [ ] **Sat Sep 12 (3h):** **Mock Exam 1** — full length
-- [ ] **Sun Sep 13 (3h):** Review every Mock 1 missed question — doc link + trap to avoid for each
-- [ ] **Sun Sep 13 (3h):** **Mock Exam 2**
-- [ ] **Mon Sep 14:** Review Mock 2 misses; build a combined miss-log across both mocks
+- [x] **Sat Sep 12 (3h):** **Mock Exam 1** — full length
+- [x] **Sun Sep 13 (3h):** Review every Mock 1 missed question — doc link + trap to avoid for each
+- [x] **Sun Sep 13 (3h):** **Mock Exam 2**
+- [x] **Mon Sep 14:** Review Mock 2 misses; build a combined miss-log across both mocks
 - [ ] **Tue Sep 15:** Buffer — deep-dive weak topics flagged by the miss-log
 - [ ] **Wed Sep 16:** **Mock Exam 3** — condensed, timed drill on weak areas + mixed review, aim for 85%+
 - [ ] **Thu Sep 17:** Light review only, no new material
