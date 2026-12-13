@@ -1,125 +1,283 @@
-# SnowPro Specialty: Gen AI (GES-C02) — Study Checklist (v3)
+# SnowPro Specialty: Generative AI (GES-C02) — Study Tracker
 
-**Status:** Restarted Dec 11, 2026 after a failed attempt (662/1000; pass 750).
+> **Target exam:** 6 February 2027  
+> **Plan window:** 13 December 2026 – 5 February 2027  
+> **Starting point:** Day 1 begins with Domain 3.0 — Snowflake Gen AI Governance  
+> **Primary source:** SnowPro Specialty: Gen AI Exam Study Guide, last updated 30 April 2026 (uploaded PDF).  
 
-**Target exam:** Tentatively first week of February 2027 (not booked).
+## How to use this tracker
+- [ ] Check off a session only after completing the study, lab/scenario, and retrieval practice.
+- [ ] Record quiz score and unresolved gaps in the daily notes or your wiki page.
+- [ ] Do not mark a topic mastered because it feels familiar: explain the design choice, identify the relevant Snowflake privilege/object, and defend the trade-off.
+- [ ] Use the official Snowflake docs linked below as the source of truth for exact syntax, limits, feature lifecycle, and regional availability.
+- [ ] Re-check feature status and documentation immediately before the exam; Snowflake AI features and usage views evolve.
 
-**Availability:** 
-* ~1 hr/day Dec 12–17
-* 2–4 hrs/day Dec 18–Jan 3
-* 2–3 hrs/weekday
-* Jan 4–25 (to confirm).
+## Exam blueprint
+| Official domain | Weight | Study allocation emphasis |
+|---|---:|---|
+| 1.0 Snowflake for Gen AI Overview | 18% | Platform architecture, interfaces, feature selection, model availability |
+| 2.0 Snowflake Gen AI Functions | 38% | AI functions, vectors, RAG, Analyst, application patterns, SPCS/Model Registry |
+| 3.0 Snowflake Gen AI Governance | 29% | Model access, RBAC/privileges, data safety, costs, usage tracking, observability |
+| 4.0 Snowflake Document Processing | 15% | AI_PARSE_DOCUMENT, AI_EXTRACT, file management, pipelines, troubleshooting |
 
-**Source of truth:** SnowProGenAIStudyGuideC02.pdf (Last Updated April 30, 2026, four domains).
+**Planning note:** Domain weights are from the uploaded official guide (page 5). This schedule deliberately starts with Domain 3 at your request, then revisits it during remediation. Domain 2 receives the largest overall practice allocation because it is 38% of the exam.
 
-## Domains and weights (from the official guide)
+## Phase gates
+### Phase 1 — 13–17 Dec 2026 (about 1 hour/day)
+- [ ] Establish baseline across all four domains.
+- [ ] Build the Domain 3 governance mental model and learn current model-access/RBAC foundations.
+- [ ] Identify weak areas and create an error log.
 
-| Domain | Weight |
-|---|---|
-| 1.0 Snowflake for Gen AI Overview | 18% |
-| 2.0 Snowflake Gen AI Functions | 38% |
-| 3.0 Snowflake Gen AI Governance | 29% |
-| 4.0 Snowflake Document Processing | 15% |
+### Phase 2 — 18 Dec 2026–3 Jan 2027 (2–4 hours/day)
+- [ ] Deep-dive Domain 3: access, privileges, security, cost, metering, observability.
+- [ ] Cover Domain 2 core functions, vectors, RAG, Analyst, and application patterns.
+- [ ] Cover Domain 1 architecture and Domain 4 document processing.
+- [ ] Complete at least one integrated governance scenario.
 
-## Verify before relying on these
+### Phase 3 — 4–25 Jan 2027 (1–2 hours weekdays; 3–4 hours weekends)
+- [ ] Remediate weak objectives using targeted drills.
+- [ ] Complete multi-feature enterprise scenarios and troubleshooting labs.
+- [ ] Practice explaining why distractors are wrong, not just selecting the right answer.
 
-- [x] Current guide in project (SnowProGenAIStudyGuideC02.pdf, April 30, 2026, four domains). Old three-domain guide removed.
-- [ ] Confirm the account-level allowlist parameter name in the docs. The guide describes it without naming it; `CORTEX_MODELS_ALLOWLIST` comes from an older guide.
-- [ ] Re-check every mock exam answer against the Snowflake docs before trusting it. Mock 3 cites Reddit-sourced tips, and the Day 1 quiz's owner's-rights claim is unverified.
-- [ ] Confirm the exam format on the official page (55 questions, 85 min, 750/1000 pass per third-party sources).
-- [ ] The guide lists legacy names (`COMPLETE`, `SUMMARIZE`, `SENTIMENT`) next to `AI_*` names. Study the `AI_*` names first and know each legacy equivalent.
+### Phase 4 — 26 Jan–5 Feb 2027 (2–3 hours weekdays; 3–4 hours weekends)
+- [ ] Complete timed full-length mock exams and structured reviews.
+- [ ] Run rapid-fire troubleshooting across all domains.
+- [ ] Finish with a concise error-log and lifecycle/status review; avoid heavy new topics on 5 Feb.
 
-## Missed objectives from the September score report (official wording)
+## Daily schedule checklist
+> The dates below follow the requested availability. Weekends in Phases 3 and 4 are assigned longer scenario/mock blocks; weekday sessions are shorter. The target exam date, 6 Feb, is intentionally reserved for the exam rather than study.
 
-Mark "Re-studied" when you've covered it, and "Re-tested" when you've got it right in a quiz.
+- [ ] **Day 01 — 2026-12-13 (Sun) — 1 hr**  
+  Domain 3 kickoff: governance control-plane mental model; baseline diagnostic; map 3.1–3.4
+- [ ] **Day 02 — 2026-12-14 (Mon) — 1 hr**  
+  3.1 Model access: feature privilege vs model-level access; current RBAC architecture
+- [ ] **Day 03 — 2026-12-15 (Tue) — 1 hr**  
+  3.1 Model access lab: SNOWFLAKE.MODELS application roles; least-privilege design
+- [ ] **Day 04 — 2026-12-16 (Wed) — 1 hr**  
+  3.2 Cortex AI Functions access: USE AI FUNCTIONS, per-function grants, CORTEX_USER / AI_FUNCTIONS_USER
+- [ ] **Day 05 — 2026-12-17 (Thu) — 1 hr**  
+  3.2 Product-specific access: Cortex Agents, Search, Analyst, embedding and Intelligence privilege matrix
+- [ ] **Day 06 — 2026-12-18 (Fri) — 2–4 hrs**  
+  3.1/3.2 REST API identity and authorization; PAT/OAuth/key-pair/session context; active role
+- [ ] **Day 07 — 2026-12-19 (Sat) — 2–4 hrs**  
+  3.2 Agent data access: warehouse, agent object, database/schema USAGE; row/masking policies; secondary roles
+- [ ] **Day 08 — 2026-12-20 (Sun) — 2–4 hrs**  
+  3.1 Cross-region inference: availability, governance, latency, residency trade-offs
+- [ ] **Day 09 — 2026-12-21 (Mon) — 2–4 hrs**  
+  3.1 Sensitive-data controls: AI_REDACT, guardrails, PII lifecycle and prompt/data exposure
+- [ ] **Day 10 — 2026-12-22 (Tue) — 2–4 hrs**  
+  3.1 Hallucination and bias risk controls; evaluation, grounding, human review trade-offs
+- [ ] **Day 11 — 2026-12-23 (Wed) — 2–4 hrs**  
+  3.3 Cost model: AI Functions tokens, warehouse compute, Cortex Search indexing/serving/embedding
+- [ ] **Day 12 — 2026-12-24 (Thu) — 2–4 hrs**  
+  3.3 Cortex Agents and Analyst cost drivers; token minimization and workload design
+- [ ] **Day 13 — 2026-12-25 (Fri) — 2–4 hrs**  
+  3.3 SPCS compute-pool/model-serving cost tracking and quota concepts
+- [ ] **Day 14 — 2026-12-26 (Sat) — 2–4 hrs**  
+  3.3 Usage views: Analyst, AISQL/AI Functions, Search, REST API, provisioned throughput and metering
+- [ ] **Day 15 — 2026-12-27 (Sun) — 2–4 hrs**  
+  3.3 Cost attribution: object tags, cost exploration, query/user/warehouse linkage and caveats
+- [ ] **Day 16 — 2026-12-28 (Mon) — 2–4 hrs**  
+  3.4 AI Observability: traces, events, evaluations, metrics, comparisons and logging
+- [ ] **Day 17 — 2026-12-29 (Tue) — 2–4 hrs**  
+  3.4 TruLens SDK: custom application instrumentation, evaluation and RAG triad metrics
+- [ ] **Day 18 — 2026-12-30 (Wed) — 2–4 hrs**  
+  Domain 3 integrated architecture lab: access + privacy + cost + observability
+- [ ] **Day 19 — 2026-12-31 (Thu) — 2–4 hrs**  
+  Domain 2.1 AI_COMPLETE / COMPLETE: current function families, structured outputs, model choice
+- [ ] **Day 20 — 2027-01-01 (Fri) — 2–4 hrs**  
+  Domain 2.1 Task-specific AI functions: classify, extract, sentiment, summarize, translate, redact
+- [ ] **Day 21 — 2027-01-02 (Sat) — 2–4 hrs**  
+  Domain 2.1 Embeddings and vector functions: dimensions, similarity/distance and practical selection
+- [ ] **Day 22 — 2027-01-03 (Sun) — 2–4 hrs**  
+  Domain 2.2 Cortex Search RAG: chunking, embeddings, reranking, hybrid retrieval and cost
+- [ ] **Day 23 — 2027-01-04 (Mon) — 1–2 hrs**  
+  Domain 2.2 Cortex Analyst: Semantic Views, verified queries, custom instructions and evaluation
+- [ ] **Day 24 — 2027-01-05 (Tue) — 1–2 hrs**  
+  Domain 1.1 Cortex platform map: Search, Analyst, Agents, AI functions, interfaces and model registry
+- [ ] **Day 25 — 2027-01-06 (Wed) — 1–2 hrs**  
+  Domain 1.2 Agents, MCP, Snowflake Intelligence, cross-region inference and REST interfaces
+- [ ] **Day 26 — 2027-01-07 (Thu) — 1–2 hrs**  
+  Domain 4.1 AI_PARSE_DOCUMENT: OCR/LAYOUT, page splitting, page limits and output shape
+- [ ] **Day 27 — 2027-01-08 (Fri) — 1–2 hrs**  
+  Domain 4.1/4.2 AI_EXTRACT: response format, prompt design, file staging and scoped URLs
+- [ ] **Day 28 — 2027-01-09 (Sat) — 3–4 hrs**  
+  Domain 4.3/4.4 Document pipelines: Streams/Tasks orchestration, errors, privileges and cost
+- [ ] **Day 29 — 2027-01-10 (Sun) — 3–4 hrs**  
+  Domain 3 remediation: model access, RBAC, function grants and REST caller identity
+- [ ] **Day 30 — 2027-01-11 (Mon) — 1–2 hrs**  
+  Domain 3 remediation: PII, cross-region inference, guardrails, hallucination/bias controls
+- [ ] **Day 31 — 2027-01-12 (Tue) — 1–2 hrs**  
+  Domain 3 remediation: usage history, spend attribution, tags, quotas and budgets
+- [ ] **Day 32 — 2027-01-13 (Wed) — 1–2 hrs**  
+  Domain 3 remediation: observability surfaces, evaluation metrics, traces and TruLens
+- [ ] **Day 33 — 2027-01-14 (Thu) — 1–2 hrs**  
+  Domain 2 remediation: AI functions syntax and function selection under scenario constraints
+- [ ] **Day 34 — 2027-01-15 (Fri) — 1–2 hrs**  
+  Domain 2 remediation: vector operations, chunking, embeddings and Cortex Search trade-offs
+- [ ] **Day 35 — 2027-01-16 (Sat) — 3–4 hrs**  
+  Domain 2 remediation: Analyst, Semantic Views, VQR, Agents and multi-turn workflows
+- [ ] **Day 36 — 2027-01-17 (Sun) — 3–4 hrs**  
+  Domain 1 remediation: Cortex architecture, feature selection, model availability and interfaces
+- [ ] **Day 37 — 2027-01-18 (Mon) — 1–2 hrs**  
+  Domain 4 remediation: document parsing/extraction, file access and orchestration
+- [ ] **Day 38 — 2027-01-19 (Tue) — 1–2 hrs**  
+  Mixed scenario lab: secure enterprise RAG with cost attribution and observability
+- [ ] **Day 39 — 2027-01-20 (Wed) — 1–2 hrs**  
+  Mixed scenario lab: governed Cortex Agent + Analyst + Search design and failure analysis
+- [ ] **Day 40 — 2027-01-21 (Thu) — 1–2 hrs**  
+  Mixed scenario lab: document intelligence pipeline with downstream retrieval
+- [ ] **Day 41 — 2027-01-22 (Fri) — 1–2 hrs**  
+  Mixed scenario lab: model choice, fine-tuning/SPCS, serving and governance trade-offs
+- [ ] **Day 42 — 2027-01-23 (Sat) — 3–4 hrs**  
+  Timed domain-weighted quiz; error log and targeted remediation
+- [ ] **Day 43 — 2027-01-24 (Sun) — 3–4 hrs**  
+  Cross-domain troubleshooting: privilege denied, model denied, region/model unavailable
+- [ ] **Day 44 — 2027-01-25 (Mon) — 1–2 hrs**  
+  Cross-domain troubleshooting: cost spike, missing usage rows, duplicated Search embedding costs
+- [ ] **Day 45 — 2027-01-26 (Tue) — 2–3 hrs**  
+  Cross-domain troubleshooting: poor retrieval, hallucinations, evaluation regression, trace gaps
+- [ ] **Day 46 — 2027-01-27 (Wed) — 2–3 hrs**  
+  Full-length mock exam 1 (timed); classify every miss by objective
+- [ ] **Day 47 — 2027-01-28 (Thu) — 2–3 hrs**  
+  Mock 1 review: explain correct answer and why each distractor fails
+- [ ] **Day 48 — 2027-01-29 (Fri) — 2–3 hrs**  
+  Full-length mock exam 2 (timed); strict exam conditions
+- [ ] **Day 49 — 2027-01-30 (Sat) — 3–4 hrs**  
+  Mock 2 review: weak-area drills and SQL/privilege recall
+- [ ] **Day 50 — 2027-01-31 (Sun) — 3–4 hrs**  
+  Rapid-fire Domain 3: access-control and cost-governance decision tree
+- [ ] **Day 51 — 2027-02-01 (Mon) — 2–3 hrs**  
+  Rapid-fire Domain 2: functions, vectors, RAG and Analyst scenarios
+- [ ] **Day 52 — 2027-02-02 (Tue) — 2–3 hrs**  
+  Rapid-fire Domain 1 + 4: architecture and document-processing scenarios
+- [ ] **Day 53 — 2027-02-03 (Wed) — 2–3 hrs**  
+  Final consolidated review: status/lifecycle traps, quotas, privileges, usage views
+- [ ] **Day 54 — 2027-02-04 (Thu) — 2–3 hrs**  
+  Light final pass: error log, memory aids, exam logistics; stop heavy study
+- [ ] **Day 55 — 2027-02-05 (Fri) — 2–3 hrs**  
+  Exam readiness checkpoint: mixed-domain 30-minute rapid recall and final weak-point triage
 
-| Objective | Official topic | Re-studied | Re-tested |
-|---|---|---|---|
-| 1.1 | Define Snowflake's Gen AI principles and features: Cortex Models and Functions, fine-tuning, Cortex Search (RAG and unstructured use cases), Cortex Analyst (text-to-SQL), Cortex Agents, Cortex Code (Snowsight and CLI), Copilot Inline, Snowflake Intelligence, AI Studio / SQL / REST interfaces, Model Registry and SPCS for your own models | [ ] | [ ] |
-| 1.2 | Outline Gen AI capabilities: prompting, vector embeddings and context windows, Cortex Search (multi-index queries, access control, usage patterns), Cortex Analyst (Semantic Views, Autopilot, YAML spec, Verified Queries, Custom Instructions), Agents, Snowflake Intelligence, cross-region inference (`CORTEX_ENABLED_CROSS_REGION`), REST APIs, MCP, Cortex Code CLI, Cortex Knowledge Extensions | [ ] | [ ] |
-| 2.1 | Apply AI functions: `AI_COMPLETE` and `COMPLETE`, structured outputs, task functions (`AI_CLASSIFY`, `AI_EXTRACT`, `AI_PARSE_DOCUMENT`, `AI_SENTIMENT`, `SUMMARIZE`, `AI_SUMMARIZE_AGG`, `AI_TRANSLATE`, `AI_EMBED`, `AI_FILTER`, `AI_AGG`, `AI_SIMILARITY`, `AI_TRANSCRIBE`, `AI_REDACT`), vector functions, helper functions (`AI_COUNT_TOKENS`, `TRY_COMPLETE`, `SPLIT_TEXT_*`, `TO_FILE`, `PROMPT`), choosing a model | [ ] | [ ] |
-| 2.2 | Data analysis use cases: unstructured data (`AI_PARSE_DOCUMENT`, `AI_EXTRACT`, `AI_SIMILARITY`, `AI_COMPLETE`, Cortex Search chunking, embeddings, semantic reranking, multi-modal audio/image) and structured data (`AI_COMPLETE`, Cortex Analyst VQR, Search integration, Suggested Questions, `CUSTOM_INSTRUCTIONS`), plus performance (model choice, latency, accuracy, Provisioned Throughput) | [ ] | [ ] |
-| 2.3 | Build or interact with chat interfaces: required privileges, invoking Cortex functions in Streamlit in Snowflake, multi-turn architecture, messages array for conversation history, Snowflake Intelligence | [ ] | [ ] |
-| 2.5 | Run third-party models in Snowflake: Snowpark Container Services (environment setup, Docker images, spec files, compute pool, image repository) and Snowflake Model Registry (logging and calling the model) | [ ] | [ ] |
-| 3.1 | Set up model access controls: restricting which models can be used, application roles, RBAC, the account-level allowlist parameter; data safety (cross-region inference, guardrails, `AI_REDACT`, reducing hallucinations and bias); REST API authentication methods | [ ] | [ ] |
-| 3.2 | Grant and revoke RBAC and privileges: specific requirements for Cortex Analyst, Search, Agents, and Snowflake Intelligence; roles `CORTEX_USER`, `CORTEX_ANALYST_USER`, `CORTEX_AGENT_USER`, `CORTEX_EMBED_USER` | [ ] | [ ] |
-| 3.3 | Manage, monitor, and optimize costs: Agent token limits, Search cost types (warehouse, `EMBED_TEXT`, serving, indexing), Analyst costs, AI function token minimization, SPCS compute pools, usage quotas, usage-history views, object tagging | [ ] | [ ] |
-| 3.4 | Use AI observability: evaluation metrics, comparisons, tracing, logging, event tables; TruLens SDK | [ ] | [ ] |
-| 4.4 | Troubleshoot and optimize document processing: extracting query errors and `GET_PRESIGNED_URL`, requirements and privileges, cost and best practices, fine-tuning `arctic-extract` models | [ ] | [ ] |
+## Domain-level completion checklist
 
-## Phase 1 · Dec 12–17 · Rebuild foundations (~1 hr/day)
+### Domain 1.0 — Snowflake for Gen AI Overview (18%)
+- [ ] Map Cortex platform components and choose among AI Functions, Cortex Search, Analyst, Agents, Snowflake Intelligence, and interfaces.
+- [ ] Explain prompting, context windows, embeddings, multi-index Search, access requirements, Semantic Views, VQR, custom instructions.
+- [ ] Explain cross-region inference and CORTEX_ENABLED_CROSS_REGION considerations; validate current behavior in docs.
+- [ ] Explain REST APIs, MCP, Cortex Code, Cortex Knowledge Extensions, Model Registry, and Snowpark Container Services at exam depth.
 
-- [x] **Sat 12/12:** Current guide in project. Missed objectives mapped to official wording (table above).
-- [ ] **Sun 12/13:** Roles and privileges (3.2). Build a table: `USE AI FUNCTIONS`, `AI_FUNCTIONS_USER`, `CORTEX_USER`, `CORTEX_ANALYST_USER`, `CORTEX_AGENT_USER`, `CORTEX_EMBED_USER`, and what each one unlocks.
-- [ ] **Mon 12/14:** Model access (3.1, access part). Account-level allowlist, per-function privileges, opting out. Work through the two questions you remembered (model A/B/C scenario; safe-response functions).
-- [ ] **Tue 12/15:** Function picker, part 1 (2.1). `AI_COMPLETE`, `AI_CLASSIFY`, `AI_EXTRACT`, `AI_SUMMARIZE_AGG`, `AI_SENTIMENT`, `AI_TRANSLATE`, `SUMMARIZE`. Note which ones support guardrails.
-- [ ] **Wed 12/16:** Function picker, part 2 (2.1). `AI_EMBED`, `AI_SIMILARITY`, `AI_FILTER`, `AI_AGG`, `AI_PARSE_DOCUMENT`, `AI_REDACT`, `AI_TRANSCRIBE`, `AI_COUNT_TOKENS`.
-- [ ] **Thu 12/17:** 15-question gap check. Include the guide's five official sample questions as a warm-up. Re-queue weak objectives.
+### Domain 2.0 — Snowflake Gen AI Functions (38%)
+- [ ] Select and apply general, task-specific, helper, and vector functions; verify exact signatures and argument types.
+- [ ] Explain model selection trade-offs: latency, accuracy, capability, context, cost, and provisioned throughput.
+- [ ] Design RAG pipelines: document normalization, chunking, embeddings, retrieval, reranking, and grounding.
+- [ ] Design Cortex Analyst workflows with Semantic Views, Verified Query Repository, custom instructions, and evaluations.
+- [ ] Build multi-turn interfaces and understand REST/Streamlit application privilege requirements.
+- [ ] Explain Snowpark Container Services and Model Registry model deployment/invocation lifecycle.
 
-## Phase 2 · Dec 18–Jan 3 · Domains 2, 3, and remaining D1/D4 gaps (2–4 hrs/day)
+### Domain 3.0 — Snowflake Gen AI Governance (29%)
+- [ ] Control model access with model-level RBAC/application roles; understand legacy CORTEX_MODELS_ALLOWLIST behavior and lifecycle.
+- [ ] Distinguish account-level USE AI FUNCTIONS / per-function grants from SNOWFLAKE database roles.
+- [ ] Grant/revoke feature-specific privileges for Cortex Analyst, Search, Agents, embeddings, and Snowflake Intelligence.
+- [ ] Explain REST API authentication and how caller identity, active role, secondary roles, object USAGE, and warehouse USAGE affect authorization.
+- [ ] Evaluate cross-region inference, sensitive-data handling, AI_REDACT, guardrails, hallucination and bias controls.
+- [ ] Identify cost components for Agents, Search, Analyst, AI Functions, and SPCS; distinguish token/AI service charges from warehouse and compute-pool costs.
+- [ ] Use the correct Account Usage history views, understand their coverage/latency/retention/deprecation caveats, and avoid double counting.
+- [ ] Use object tags/cost attribution, quotas/budgets where supported, and explain enforcement/monitoring trade-offs.
+- [ ] Distinguish native Snowflake observability from custom-app TruLens instrumentation; explain traces, events, evaluations, metrics, and comparisons.
 
-- [ ] **Fri 12/18** (3 hrs): 2.1 · `AI_COMPLETE`, structured outputs, guardrails option, prompt objects, `TO_FILE`
-- [ ] **Sat 12/19** (4 hrs): 2.1 · Task functions: `AI_CLASSIFY`, `AI_EXTRACT`, `AI_SENTIMENT`, `SUMMARIZE`, `AI_SUMMARIZE_AGG`, `AI_TRANSLATE`
-- [ ] **Sun 12/20** (3 hrs): 2.1 · `AI_EMBED`, `AI_SIMILARITY`, `AI_FILTER`, `AI_AGG`, vector functions (inner product, L1/L2, cosine, truncate, normalize, sum/min/max/avg)
-- [ ] **Mon 12/21** (2 hrs): 1.1 and 1.2 · Cortex Code (Snowsight and CLI), Copilot Inline, Snowflake Intelligence, Cortex Knowledge Extensions, MCP, REST APIs
-- [ ] **Tue 12/22** (3 hrs): 2.2 · Cortex Search: multi-index queries, access control requirements, recursive markdown splitting, chunk sizing, embedding models, semantic reranking. Plus `AI_COUNT_TOKENS` and `TRY_COMPLETE`.
-- [ ] **Wed 12/23** (2 hrs): 2.3 · Chat interfaces: required privileges, Streamlit in Snowflake, multi-turn architecture, messages array, Snowflake Intelligence
-- [ ] **Thu 12/24** (2 hrs): 1.2 · Cortex Analyst: Semantic Views, Autopilot, YAML spec, Verified Queries, Custom Instructions. Compare with Search and Agents.
-- [ ] **Fri 12/25** (optional, 1 hr): Holiday. Flashcard-style recall only.
-- [ ] **Sat 12/26** (4 hrs): 3.1 · Model access and data safety: allowlist, application roles, cross-region inference, guardrails, `AI_REDACT`, hallucination and bias, REST authentication
-- [ ] **Sun 12/27** (4 hrs): **Mock Exam 2**, timed 85 min. Then review every miss with its doc link.
-- [ ] **Mon 12/28** (3 hrs): 3.2 · RBAC and privileges per feature: Analyst, Search, Agents, Snowflake Intelligence, and the four `CORTEX_*_USER` roles
-- [ ] **Tue 12/29** (3 hrs): 3.3 · Costs: Agent token limits, Search cost types, token minimization for AI functions, usage-history views, object tagging. Run the usage queries in your trial account.
-- [ ] **Wed 12/30** (3 hrs): 2.5 · SPCS and Model Registry: environment setup, Docker images, spec files, compute pool, image repository, logging and calling a model. Include SPCS compute costs.
-- [ ] **Thu 12/31** (2 hrs): 3.4 · AI observability: evaluation metrics, comparisons, tracing, logging, event tables, TruLens SDK
-- [ ] **Fri 1/1** (1 hr): Holiday. Review the distinctions sheet.
-- [ ] **Sat 1/2** (3 hrs): 4.4 · Troubleshooting document processing: `GET_PRESIGNED_URL`, requirements and privileges, cost and best practices, `arctic-extract` fine-tuning. Refresh 4.1–4.3: `AI_PARSE_DOCUMENT` OCR and LAYOUT modes, `page_split` and `page_limit`, `AI_EXTRACT` response formats, Streams and Tasks.
-- [ ] **Sun 1/3** (2 hrs): 15-question gap check. Update this checklist.
+### Domain 4.0 — Snowflake Document Processing (15%)
+- [ ] Use AI_PARSE_DOCUMENT OCR and LAYOUT modes; explain page splitting/page limits and output structure.
+- [ ] Use AI_EXTRACT with appropriate response formats and prompt design.
+- [ ] Prepare/upload staged documents and use supported file URL patterns and privileges.
+- [ ] Orchestrate document workflows with Streams and Tasks; troubleshoot errors and optimize cost.
+- [ ] Explain Arctic-Extract fine-tuning at the level required by the current guide/docs.
 
-## Phase 3 · Jan 4–25 · Coverage and scenarios (2–3 hrs/weekday, to confirm)
+## Daily evidence / score log
+| Date | Session | Quiz score | Scenario defended? | Weak objective / follow-up |
+|---|---|---:|---|---|
+| 2026-12-13 | Day 01 |  |  |  |
+| 2026-12-14 | Day 02 |  |  |  |
+| 2026-12-15 | Day 03 |  |  |  |
+| 2026-12-16 | Day 04 |  |  |  |
+| 2026-12-17 | Day 05 |  |  |  |
+| 2026-12-18 | Day 06 |  |  |  |
+| 2026-12-19 | Day 07 |  |  |  |
+| 2026-12-20 | Day 08 |  |  |  |
+| 2026-12-21 | Day 09 |  |  |  |
+| 2026-12-22 | Day 10 |  |  |  |
+| 2026-12-23 | Day 11 |  |  |  |
+| 2026-12-24 | Day 12 |  |  |  |
+| 2026-12-25 | Day 13 |  |  |  |
+| 2026-12-26 | Day 14 |  |  |  |
+| 2026-12-27 | Day 15 |  |  |  |
+| 2026-12-28 | Day 16 |  |  |  |
+| 2026-12-29 | Day 17 |  |  |  |
+| 2026-12-30 | Day 18 |  |  |  |
+| 2026-12-31 | Day 19 |  |  |  |
+| 2027-01-01 | Day 20 |  |  |  |
+| 2027-01-02 | Day 21 |  |  |  |
+| 2027-01-03 | Day 22 |  |  |  |
+| 2027-01-04 | Day 23 |  |  |  |
+| 2027-01-05 | Day 24 |  |  |  |
+| 2027-01-06 | Day 25 |  |  |  |
+| 2027-01-07 | Day 26 |  |  |  |
+| 2027-01-08 | Day 27 |  |  |  |
+| 2027-01-09 | Day 28 |  |  |  |
+| 2027-01-10 | Day 29 |  |  |  |
+| 2027-01-11 | Day 30 |  |  |  |
+| 2027-01-12 | Day 31 |  |  |  |
+| 2027-01-13 | Day 32 |  |  |  |
+| 2027-01-14 | Day 33 |  |  |  |
+| 2027-01-15 | Day 34 |  |  |  |
+| 2027-01-16 | Day 35 |  |  |  |
+| 2027-01-17 | Day 36 |  |  |  |
+| 2027-01-18 | Day 37 |  |  |  |
+| 2027-01-19 | Day 38 |  |  |  |
+| 2027-01-20 | Day 39 |  |  |  |
+| 2027-01-21 | Day 40 |  |  |  |
+| 2027-01-22 | Day 41 |  |  |  |
+| 2027-01-23 | Day 42 |  |  |  |
+| 2027-01-24 | Day 43 |  |  |  |
+| 2027-01-25 | Day 44 |  |  |  |
+| 2027-01-26 | Day 45 |  |  |  |
+| 2027-01-27 | Day 46 |  |  |  |
+| 2027-01-28 | Day 47 |  |  |  |
+| 2027-01-29 | Day 48 |  |  |  |
+| 2027-01-30 | Day 49 |  |  |  |
+| 2027-01-31 | Day 50 |  |  |  |
+| 2027-02-01 | Day 51 |  |  |  |
+| 2027-02-02 | Day 52 |  |  |  |
+| 2027-02-03 | Day 53 |  |  |  |
+| 2027-02-04 | Day 54 |  |  |  |
+| 2027-02-05 | Day 55 |  |  |  |
 
-- [ ] **Jan 4–8:** 2.4 (Cortex functions in data pipelines: SQL interface, extraction, enrichment, augmentation, transformation). Scenario drills on 2.2 structured vs unstructured.
-- [ ] **Jan 9–12:** 1.1 and 1.2 scenario drills: which Snowflake capability fits a business requirement (Cortex Code, Intelligence, MCP, interfaces, BYO models).
-- [ ] **Jan 13–16:** Objective drills across all 11 missed objectives. Prioritize anything that missed twice in quizzes.
-- [ ] **Sat 1/17:** **Mock Exam 3**, timed 85 min. Then review every miss.
-- [ ] **Jan 18–25:** Buffer on misses from Mock 3. Mixed scenario sets.
+## High-priority official Snowflake references
+- [Governance and availability](https://docs.snowflake.com/en/user-guide/snowflake-cortex/governance-and-availability)
+- [Model access control](https://docs.snowflake.com/en/user-guide/snowflake-cortex/governance-and-availability/model-access-control)
+- [Cortex AI Functions privileges and model access](https://docs.snowflake.com/en/user-guide/snowflake-cortex/aisql-privileges-and-access)
+- [Cortex Agents access control and authentication](https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-agents-setup)
+- [AI cost management and governance](https://docs.snowflake.com/en/user-guide/snowflake-cortex/governance-and-availability/ai-cost-management-and-governance)
+- [AI Observability](https://docs.snowflake.com/en/user-guide/snowflake-cortex/ai-observability)
+- [Cortex Search costs](https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-search/cortex-search-costs)
+- [Cortex Analyst](https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-analyst)
+- [Cortex AI SQL](https://docs.snowflake.com/en/user-guide/snowflake-cortex/aisql)
+- [AI_PARSE_DOCUMENT](https://docs.snowflake.com/en/sql-reference/functions/ai_parse_document)
+- [AI_EXTRACT](https://docs.snowflake.com/en/sql-reference/functions/ai_extract)
+- [Streams](https://docs.snowflake.com/en/user-guide/streams-intro)
+- [Tasks](https://docs.snowflake.com/en/user-guide/tasks-intro)
 
-## Phase 4 · Jan 26–Feb 1 · Taper
+## Version and source-control notes
+- Official uploaded study guide is dated **30 April 2026** and is the basis for the exam objectives and weights in this tracker.
+- The companion URL pack includes current documentation links and a supplementary third-party GES-C02 change-analysis article. Use the official Snowflake guide/docs ahead of the article.
+- **Lifecycle trap:** the guide lists the account-level model allowlist parameter under Domain 3. Current Snowflake docs describe model-level RBAC as the recommended mechanism and identify CORTEX_MODELS_ALLOWLIST as legacy/deprecated. Learn the exam-guide term, but use current RBAC behavior when designing a new production control.
+- **Usage-view trap:** do not assume every view listed in the guide remains the preferred current source. Confirm current view names, coverage windows, deprecation dates, and double-counting notes in the live cost-governance documentation.
+- No leaked exam questions or dumps are used. Practice questions in the daily modules are original scenario-based questions.
 
-- [ ] **Jan 26–28:** Finish the one-page distinctions sheet: `AI_COMPLETE` vs task functions; Cortex Search vs Analyst vs Agents; model access controls vs RBAC roles; SPCS vs Model Registry; `AI_EXTRACT` vs `AI_PARSE_DOCUMENT`.
-- [ ] **Jan 29 (optional):** One final mock. Only if it fits the schedule.
-- [ ] **Jan 30–Feb 1:** Light review only. No new material.
-- [ ] **Book the exam** once Mock 3 is 80%+ with no repeated misses. Target: Feb 2–6.
+## Exam-day checklist — 6 Feb 2027
+- [ ] Confirm exam appointment, identification, environment, and check-in requirements.
+- [ ] Review only the error log and high-value memory aids.
+- [ ] Read each scenario for the actual constraint: least privilege, region, latency, privacy, cost, evaluation, or operational ownership.
+- [ ] Eliminate answers that grant broader access, conflate usage telemetry with traces, or rely on deprecated controls without acknowledging migration.
 
-## Official sample questions (guide pages 14–15)
-
-Use these as warm-ups, not as the main practice set:
-1. Credit consumption for AI services (metering history views).
-2. Role of memory in a multi-turn chat with Cortex Analyst.
-3. Structuring a workflow for invoices (fields) vs legal contracts (Markdown with tables).
-4. Chatbot over PDFs (answer: Cortex Search).
-5. Lesson plan generation (answer: `AI_COMPLETE`).
-
-## Progress log
-
-| Date | Activity | Score | Notes |
-|---|---|---|---|
-| 12/12 | Guide verified, missed objectives mapped | — | Old three-domain guide removed |
-| | | | |
-
-## Reference links (verified Dec 12, 2026)
-
-- AI_COMPLETE: https://docs.snowflake.com/en/sql-reference/functions/ai_complete
-- AI_COMPLETE single-string syntax and guardrails option: https://docs.snowflake.com/en/sql-reference/functions/ai_complete-single-string
-- Cortex AI Functions overview: https://docs.snowflake.com/user-guide/snowflake-cortex/aisql
-- Privileges and model access for AI Functions: https://docs.snowflake.com/user-guide/snowflake-cortex/aisql-privileges-and-access
-- Cortex Analyst access control: https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-analyst
-- Cortex Agents access control: https://docs.snowflake.com/user-guide/snowflake-cortex/cortex-agents-setup
-- Opt out of Snowflake AI features: https://docs.snowflake.com/en/user-guide/snowflake-cortex/opting-out
-- Cortex Guard GA release note (Jul 24, 2024): https://docs.snowflake.com/en/release-notes/2024/other/2024-07-24-cortex-llm-updates
-- USE AI FUNCTIONS privilege (Feb 20, 2026): https://docs.snowflake.com/En/release-notes/2026/other/2026-02-20-use-ai-functions-privilege
-- AI_FUNCTIONS_USER role (Apr 2, 2026): https://docs.snowflake.com/release-notes/2026/other/2026-04-02-ai-functions-user-db-role
-- Cortex AI guardrails: https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-ai-guardrails
-- Official certification page: https://learn.snowflake.com/en/certifications/snowpro-GenAI-C02/
-
-Guide resources without verified URLs yet (look up on docs.snowflake.com when each session starts): Control Model Access, Cortex LLM Allowlist, Snowflake Database Roles, AI_REDACT, AI Observability, Cortex Search costs, Arctic-Extract Fine-tuning, Parsing Documents (AI_PARSE_DOCUMENT), Model Registry Overview, Snowpark Container Services Overview.
+---
+*Tracker generated 13 December 2026. Re-validate Snowflake feature status and documentation before the exam.*
